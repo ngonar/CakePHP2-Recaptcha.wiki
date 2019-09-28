@@ -1,4 +1,4 @@
-Google Recaptcha Implementation
+# Google Recaptcha Implementation
 
 1. Create your google recaptcha account on https://www.google.com/recaptcha/
 
