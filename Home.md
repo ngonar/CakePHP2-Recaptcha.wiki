@@ -3,8 +3,8 @@ Google Recaptcha Implementation
 1. Create your google recaptcha account on https://www.google.com/recaptcha/
 
 2. Get your keys (private n public)
-   private key for your server config
-   public key for your html page (ex : login page, ...)
+   * private key for your server config
+   * public key for your html page (ex : login page, ...)
 
 3. Put the keys on bootstrap
 ```
